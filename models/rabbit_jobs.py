@@ -11,6 +11,7 @@ class WarehouseRabbitJobs(models.AbstractModel):
     _description = ('RabbitMQ Jobs for War'
                     'ehouse Managers')
 
+    # vflgklf
     @job
     def process_manager_message(self, message_json):
         """
