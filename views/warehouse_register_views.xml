@@ -1,0 +1,109 @@
+<odoo>
+    <record id="view_warehouse_to_receive_list" model="ir.ui.view">
+        <field name="name">warehouse.to.receive.list</field>
+        <field name="model">warehouse.to.receive</field>
+        <field name="arch" type="xml">
+            <list string="Register 'To Receive'">
+                <field name="date"/>
+                <field name="parsel_id"/>
+                <field name="move_type"/>
+                <field name="quantity"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_warehouse_to_receive_form" model="ir.ui.view">
+        <field name="name">warehouse.to.receive.form</field>
+        <field name="model">warehouse.to.receive</field>
+        <field name="arch" type="xml">
+            <form string="Register 'To Receive'">
+                <group>
+                    <field name="date"/>
+                    <field name="parsel_id"/>
+                    <field name="move_type"/>
+                    <field name="quantity"/>
+                </group>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_warehouse_to_receive" model="ir.actions.act_window">
+        <field name="name">To Receive</field>
+        <field name="res_model">warehouse.to.receive</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="view_warehouse_to_ship_list" model="ir.ui.view">
+        <field name="name">warehouse.to.ship.list</field>
+        <field name="model">warehouse.to.ship</field>
+        <field name="arch" type="xml">
+            <list string="Register 'To Ship'">
+                <field name="date"/>
+                <field name="parsel_id"/>
+                <field name="move_type"/>
+                <field name="quantity"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_warehouse_to_ship_form" model="ir.ui.view">
+        <field name="name">warehouse.to.ship.form</field>
+        <field name="model">warehouse.to.ship</field>
+        <field name="arch" type="xml">
+            <form string="Register 'To Ship'">
+                <group>
+                    <field name="date"/>
+                    <field name="parsel_id"/>
+                    <field name="move_type"/>
+                    <field name="quantity"/>
+                </group>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_warehouse_to_ship" model="ir.actions.act_window">
+        <field name="name">To Ship</field>
+        <field name="res_model">warehouse.to.ship</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="view_warehouse_in_stock_list" model="ir.ui.view">
+        <field name="name">warehouse.in.stock.list</field>
+        <field name="model">warehouse.in.stock</field>
+        <field name="arch" type="xml">
+            <list string="Register 'In Stock'">
+                <field name="date"/>
+                <field name="parsel_id"/>
+                <field name="warehouse_id"/>
+                <field name="zone"/>
+                <field name="cell"/>
+                <field name="move_type"/>
+                <field name="quantity"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_warehouse_in_stock_form" model="ir.ui.view">
+        <field name="name">warehouse.in.stock.form</field>
+        <field name="model">warehouse.in.stock</field>
+        <field name="arch" type="xml">
+            <form string="Register 'In Stock'">
+                <group>
+                    <field name="date"/>
+                    <field name="parsel_id"/>
+                    <field name="warehouse_id"/>
+                    <field name="zone"/>
+                    <field name="cell"/>
+                    <field name="move_type"/>
+                    <field name="quantity"/>
+                </group>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_warehouse_in_stock" model="ir.actions.act_window">
+        <field name="name">In Stock</field>
+        <field name="res_model">warehouse.in.stock</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

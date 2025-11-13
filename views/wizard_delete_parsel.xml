@@ -1,0 +1,18 @@
+<odoo>
+    <record id="view_wizard_delete_parsel_form" model="ir.ui.view">
+        <field name="name">wizard.delete.parsel.form</field>
+        <field name="model">wizard.delete.parsel</field>
+        <field name="arch" type="xml">
+            <form string="Delete Confirmation">
+                <group>
+                    <field name="parsel_id" readonly="1"/>
+                    <field name="confirm"/>
+                </group>
+                <footer>
+                    <button name="action_confirm_delete" type="object" string="Delete" class="btn-danger"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

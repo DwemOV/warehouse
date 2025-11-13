@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- заг. налаштування -->
+    <record id="action_open_general_settings" model="ir.actions.act_window">
+        <field name="name">General Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="context">{}</field>
+    </record>
+
+    <!-- посилки -->
+    <record id="warehouse_parsel_act_window" model="ir.actions.act_window">
+        <field name="name">Parcels</field>
+        <field name="res_model">warehouse.parsel</field>
+        <field name="view_mode">list,kanban,form</field>
+         <field name="context">{'chatter_position': 'sided', 'show_total': True, 'display_mode': 'classic'}</field>
+    </record>
+
+    <!-- склади -->
+    <record id="warehouse_storage_act_window" model="ir.actions.act_window">
+        <field name="name">Storages</field>
+        <field name="res_model">warehouse.storage</field>
+        <field name="view_mode">list,kanban,form</field>
+    </record>
+
+    <!-- перевізники -->
+    <record id="warehouse_carrier_act_window" model="ir.actions.act_window">
+        <field name="name">Carriers</field>
+        <field name="res_model">warehouse.carrier</field>
+        <field name="view_mode">list,kanban,form</field>
+    </record>
+
+    <!-- проекти -->
+    <record id="warehouse_project_act_window" model="ir.actions.act_window">
+        <field name="name">Projects</field>
+        <field name="res_model">warehouse.project</field>
+        <field name="view_mode">list,kanban,form</field>
+    </record>
+
+    <!--  регістри-->
+    <record id="action_register_receive" model="ir.actions.act_window">
+        <field name="name">To Receive</field>
+        <field name="res_model">warehouse.to.receive</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_register_stock" model="ir.actions.act_window">
+        <field name="name">In Stock</field>
+        <field name="res_model">warehouse.in.stock</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="action_register_ship" model="ir.actions.act_window">
+        <field name="name">To Ship</field>
+        <field name="res_model">warehouse.to.ship</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+<!--    менеджера-->
+    <record id="action_warehouse_manager" model="ir.actions.act_window">
+        <field name="name">Managers</field>
+        <field name="res_model">warehouse.manager</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>

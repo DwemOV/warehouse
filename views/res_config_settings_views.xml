@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <record id="res_config_settings_view_form_inherit_warehouse" model="ir.ui.view">
+    <field name="name">res.config.settings.view.form.inherit.warehouse</field>
+    <field name="model">res.config.settings</field>
+    <field name="inherit_id" ref="base_setup.res_config_settings_view_form"/>
+    <field name="priority" eval="30"/>
+    <field name="arch" type="xml">
+      <xpath expr="//form" position="inside">
+        <app string="Module Warehouse" name="warehouse" data-string="Warehouse">
+          <block title="Directories" id="warehouse_directory_settings">
+            <setting id="warehouse_storage_link_setting"
+                     string="Warehouses"
+                     help="Directory of storage warehouses.">
+              <div class="content-group">
+                <a type="action"
+                   name="%(warehouse.warehouse_storage_act_window)d"
+                   class="btn btn-link"
+                   role="button">
+                  Open the warehouse directory
+                </a>
+              </div>
+            </setting>
+
+            <setting id="warehouse_carrier_link_setting"
+                     string="Carriers"
+                     help="The carriers directory stores general information about shipping carriers.">
+              <div class="content-group">
+                <a type="action"
+                   name="%(warehouse.warehouse_carrier_act_window)d"
+                   class="btn btn-link"
+                   role="button">
+                  Open the carriers directory
+                </a>
+              </div>
+            </setting>
+
+            <setting id="warehouse_project_link_setting"
+                     string="Projects"
+                     help="The projects directory stores general information about company projects.">
+              <div class="content-group">
+                <a type="action"
+                   name="%(warehouse.warehouse_project_act_window)d"
+                   class="btn btn-link"
+                   role="button">
+                  Open the projects directory
+                </a>
+              </div>
+            </setting>
+          </block>
+        </app>
+      </xpath>
+    </field>
+  </record>
+</odoo>

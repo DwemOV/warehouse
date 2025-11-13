@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="warehouse_root_menu"
+              name="Warehouse"
+              web_icon="warehouse,static/description/icon.svg"
+              sequence="10"/>
+
+    <menuitem id="parsel_menu"
+              name="Parcels"
+              parent="warehouse_root_menu"
+              action="warehouse_parsel_act_window"
+              sequence="20"/>
+
+    <menuitem id="catalog_menu"
+              name="Catalog"
+              parent="warehouse_root_menu"
+              sequence="20"/>
+
+    <menuitem id="warehouse_menu_settings"
+              name="Settings"
+              parent="warehouse_root_menu"
+              sequence="40"/>
+
+    <menuitem id="warehouse_menu_general_settings"
+              name="General Settings"
+              parent="warehouse_menu_settings"
+              action="action_open_general_settings"
+              sequence="50"/>
+
+    <menuitem id="menu_warehouse_manager_root"
+              name="Managers"
+              parent="catalog_menu"
+              action="action_warehouse_manager"
+              sequence="10"/>
+
+    <menuitem id="menu_separator_warehouse"
+              parent="catalog_menu"
+              name="separator"
+              sequence="20"/>
+
+    <menuitem id="menu_warehouse_project_root"
+              name="Project"
+              parent="catalog_menu"
+              action="warehouse_project_act_window"
+              sequence="30"/>
+
+</odoo>

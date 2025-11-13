@@ -1,0 +1,36 @@
+<odoo>
+    <record id="view_warehouse_manager_list" model="ir.ui.view">
+        <field name="name">warehouse.manager.list</field>
+        <field name="model">warehouse.manager</field>
+        <field name="arch" type="xml">
+            <list string="Managers">
+                <field name="guid"/>
+                <field name="code"/>
+                <field name="name"/>
+                <field name="fio"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_warehouse_manager_form" model="ir.ui.view">
+        <field name="name">warehouse.manager.form</field>
+        <field name="model">warehouse.manager</field>
+        <field name="arch" type="xml">
+            <form string="Manager">
+                <sheet>
+                    <group>
+                        <field name="guid"/>
+                        <field name="code"/>
+                        <field name="name"/>
+                        <field name="fio"/>
+                        <field name="active"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+
+
+</odoo>

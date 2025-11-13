@@ -1,0 +1,829 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* warehouse
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-11-04 13:43+0000\n"
+"PO-Revision-Date: 2025-11-04 13:43+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_kanban_view
+msgid "<span style=\"color:green; font-weight:bold;\">Active</span>"
+msgstr "<span style=\"color:green; font-weight:bold;\">Активна</span>"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_kanban_view
+msgid "<span style=\"color:red; font-weight:bold;\">Archived</span>"
+msgstr "<span style=\"color:red; font-weight:bold;\">Заархівована</span>"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_kanban_view
+msgid "<strong>Activity: </strong>"
+msgstr "<strong>Активність: </strong>"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_kanban_view
+msgid "<strong>Author: </strong>"
+msgstr "<strong>Автор: </strong>"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_kanban_view
+msgid "<strong>Barcode: </strong>"
+msgstr "<strong>Штрихкод: </strong>"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_kanban_view
+msgid "<strong>Created: </strong>"
+msgstr "<strong>Створено: </strong>"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_kanban_view
+msgid "<strong>Status: </strong>"
+msgstr "<strong>Статус: </strong>"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__message_needaction
+msgid "Action Needed"
+msgstr "Потрібна дія"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__active
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_search_view
+msgid "Active"
+msgstr "Активна"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__activity_ids
+msgid "Activities"
+msgstr "Активності"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Позначення виключення активності"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__activity_state
+msgid "Activity State"
+msgstr "Стан активності"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_search_view
+msgid "Activity Status"
+msgstr "Статус активності"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Іконка типу активності"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_parcel_form
+msgid "Add to Archive"
+msgstr "Додати до архіву"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__send_allowed
+msgid "Allowed to Send"
+msgstr "Дозволено до відправки"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_search_view
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_parcel_form
+msgid "Archived"
+msgstr "Заархівовано"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__message_attachment_count
+msgid "Attachment Count"
+msgstr "Кількість вкладень"
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_to_receive__move_type__plus
+msgid "Awaiting Receipt (Plus)"
+msgstr "Очікується отримання (Плюс)"
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_to_ship__move_type__plus
+msgid "Awaiting Shipment (Plus)"
+msgstr "Очікується відправлення (Плюс)"
+
+#. module: warehouse
+#: model:ir.model,name:warehouse.model_warehouse_register_base
+msgid "Base class for registers (automatic quantity sign)"
+msgstr "Базовий клас для регістрів (автоматичний знак кількості)"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.carrier_search_view
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_search_view
+#: model_terms:ir.ui.view,arch_db:warehouse.project_search_view
+msgid "By Date"
+msgstr "За датою"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.carrier_search_view
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_search_view
+#: model_terms:ir.ui.view,arch_db:warehouse.project_search_view
+msgid "By Name"
+msgstr "За назвою"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_search_view
+msgid "By Project"
+msgstr "За проєктом"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_search_view
+msgid "By Status"
+msgstr "За статусом"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.view_wizard_delete_parsel_form
+msgid "Cancel"
+msgstr "Скасувати"
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_parsel__state__cancelled
+msgid "Cancelled"
+msgstr "Скасовано"
+
+#. module: warehouse
+#. odoo-python
+#: code:addons/warehouse/models/parsel.py:0
+#: code:addons/warehouse/wizard/wizard_delete_parsel.py:0
+msgid "Cannot delete an active parcel. Please archive it first."
+msgstr "Неможливо видалити активну посилку. Спочатку заархівуйте її."
+
+#. module: warehouse
+#. odoo-python
+#: code:addons/warehouse/models/parsel.py:0
+msgid "Cannot delete parcel '%s' because it is not archived!"
+msgstr "Неможливо видалити посилку «%s», оскільки вона не заархівована!"
+
+#. module: warehouse
+#: model:ir.model,name:warehouse.model_warehouse_carrier
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__carrier_id
+msgid "Carrier"
+msgstr "Перевізник"
+
+#. module: warehouse
+#: model:ir.actions.act_window,name:warehouse.warehouse_carrier_act_window
+#: model_terms:ir.ui.view,arch_db:warehouse.res_config_settings_view_form_inherit_warehouse
+msgid "Carriers"
+msgstr "Перевізники"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__cell
+msgid "Cell"
+msgstr "Комірка"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__change_log
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_parcel_form
+msgid "Change History"
+msgstr "Історія змін"
+
+#. module: warehouse
+#: model:ir.model,name:warehouse.model_res_config_settings
+msgid "Config Settings"
+msgstr "Налаштування"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_wizard_delete_parsel__confirm
+msgid "Confirm Deletion"
+msgstr "Підтвердити видалення"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__create_date_formatted
+#: model_terms:ir.ui.view,arch_db:warehouse.warehouse_parsel_list_view
+msgid "Created"
+msgstr "Створено"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.carrier_search_view
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_search_view
+#: model_terms:ir.ui.view,arch_db:warehouse.project_search_view
+#: model_terms:ir.ui.view,arch_db:warehouse.storage_search_view
+msgid "Created Today"
+msgstr "Створено сьогодні"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_carrier__create_uid
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__create_uid
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__create_uid
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_project__create_uid
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_storage__create_uid
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_receive__create_uid
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_ship__create_uid
+#: model:ir.model.fields,field_description:warehouse.field_wizard_delete_parsel__create_uid
+msgid "Created by"
+msgstr "Створив"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_carrier__create_date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__create_date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__create_date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_project__create_date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_storage__create_date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_receive__create_date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_ship__create_date
+#: model:ir.model.fields,field_description:warehouse.field_wizard_delete_parsel__create_date
+msgid "Created on"
+msgstr "Створено"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_receive__date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_ship__date
+#: model_terms:ir.ui.view,arch_db:warehouse.storage_search_view
+msgid "Date"
+msgstr "Дата"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_project__days_to_expire
+msgid "Days to Expire"
+msgstr "Днів до протермінування"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_parcel_form
+#: model_terms:ir.ui.view,arch_db:warehouse.view_wizard_delete_parsel_form
+msgid "Delete"
+msgstr "Видалити"
+
+#. module: warehouse
+#. odoo-python
+#: code:addons/warehouse/models/parsel.py:0
+#: model_terms:ir.ui.view,arch_db:warehouse.view_wizard_delete_parsel_form
+msgid "Delete Confirmation"
+msgstr "Підтвердження видалення"
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_parsel__state__delivered
+msgid "Delivered"
+msgstr "Доставлено"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__address
+msgid "Delivery Address"
+msgstr "Адреса доставки"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.res_config_settings_view_form_inherit_warehouse
+msgid "Directories"
+msgstr "Довідники"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.res_config_settings_view_form_inherit_warehouse
+msgid "Directory of storage warehouses."
+msgstr "Довідник склади зберігання"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_carrier__display_name
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__display_name
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__display_name
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_project__display_name
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_storage__display_name
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_receive__display_name
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_ship__display_name
+#: model:ir.model.fields,field_description:warehouse.field_wizard_delete_parsel__display_name
+msgid "Display Name"
+msgstr "Відображуване ім’я"
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_parsel__state__disposed
+msgid "Disposed"
+msgstr "Утилізовано"
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_parsel__state__draft
+msgid "Draft"
+msgstr "Чорновик"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_search_view
+msgid "Filters"
+msgstr "Фільтри"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__message_follower_ids
+msgid "Followers"
+msgstr "Підписники"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Підписники (Партнери)"
+
+#. module: warehouse
+#: model:ir.model.fields,help:warehouse.field_warehouse_parsel__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Підписники (Партнери)"
+
+#. module: warehouse
+#: model:ir.actions.act_window,name:warehouse.action_open_general_settings
+#: model:ir.ui.menu,name:warehouse.warehouse_menu_general_settings
+msgid "General Settings"
+msgstr "Загальні налаштування"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.carrier_search_view
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_search_view
+#: model_terms:ir.ui.view,arch_db:warehouse.project_search_view
+#: model_terms:ir.ui.view,arch_db:warehouse.storage_search_view
+msgid "Group By"
+msgstr "Групувати за"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__has_message
+msgid "Has Message"
+msgstr "Має повідомлення"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__height
+msgid "Height"
+msgstr "Висота"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_carrier__id
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__id
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__id
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_project__id
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_storage__id
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_receive__id
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_ship__id
+#: model:ir.model.fields,field_description:warehouse.field_wizard_delete_parsel__id
+msgid "ID"
+msgstr "ID"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__activity_exception_icon
+msgid "Icon"
+msgstr "Піктограма"
+
+#. module: warehouse
+#: model:ir.model.fields,help:warehouse.field_warehouse_parsel__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Іконка для позначення виняткової активності."
+
+#. module: warehouse
+#: model:ir.model.fields,help:warehouse.field_warehouse_parsel__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Якщо позначено, нові повідомлення потребують вашої уваги"
+
+#. module: warehouse
+#: model:ir.model.fields,help:warehouse.field_warehouse_parsel__message_has_error
+#: model:ir.model.fields,help:warehouse.field_warehouse_parsel__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Якщо позначено, деякі повідомлення мають помилку доставки."
+
+
+#. module: warehouse
+#: model:ir.actions.act_window,name:warehouse.action_register_stock
+#: model:ir.actions.act_window,name:warehouse.action_warehouse_in_stock
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__in_stock_count
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_parsel__state__in_stock
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_parcel_form
+msgid "In Stock"
+msgstr "На складі"
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_in_stock__move_type__plus
+msgid "In Stock (Plus)"
+msgstr "На складі (Плюс)"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__message_is_follower
+msgid "Is Follower"
+msgstr "Є підписником"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_carrier__write_uid
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__write_uid
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__write_uid
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_project__write_uid
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_storage__write_uid
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_receive__write_uid
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_ship__write_uid
+#: model:ir.model.fields,field_description:warehouse.field_wizard_delete_parsel__write_uid
+msgid "Last Updated by"
+msgstr "Остання зміна користувачем"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_carrier__write_date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__write_date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__write_date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_project__write_date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_storage__write_date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_receive__write_date
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_ship__write_date
+#: model:ir.model.fields,field_description:warehouse.field_wizard_delete_parsel__write_date
+msgid "Last Updated on"
+msgstr "Остання зміна"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__length
+msgid "Length"
+msgstr "Довжина"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__barcode_mmpo
+msgid "MMPO Barcode"
+msgstr "Штрихкод ММПО"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_parcel_form
+msgid "Main"
+msgstr "Головний"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__name
+msgid "MeestChina Barcode"
+msgstr "Штрихкод MeestChina"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__message_has_error
+msgid "Message Delivery error"
+msgstr "Помилка доставки повідомлення"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__message_ids
+msgid "Messages"
+msgstr "Повідомлення"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.res_config_settings_view_form_inherit_warehouse
+msgid "Module Warehouse"
+msgstr "Модуль Склад"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__move_type
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_receive__move_type
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_ship__move_type
+msgid "Movement Type"
+msgstr "Тип руху"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Кінцевий термін моєї активності"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_carrier__name
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_project__name
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_storage__name
+#: model_terms:ir.ui.view,arch_db:warehouse.storage_search_view
+msgid "Name"
+msgstr "Назва"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Кінцевий термін наступної активності"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_parsel__state__not_found
+msgid "Not Found in WMS"
+msgstr "Не знайдено в WMS"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__pieces
+msgid "Number of Pieces"
+msgstr "Кількість місць"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__message_has_error_counter
+msgid "Number of errors"
+msgstr "Кількість помилок"
+
+#. module: warehouse
+#: model:ir.model.fields,help:warehouse.field_warehouse_parsel__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Кількість повідомлень, що потребують дій"
+
+#. module: warehouse
+#: model:ir.model.fields,help:warehouse.field_warehouse_parsel__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Кількість повідомлень із помилкою доставки"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.res_config_settings_view_form_inherit_warehouse
+msgid "Open the carriers directory"
+msgstr "Відкрити довідник перевізників"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.res_config_settings_view_form_inherit_warehouse
+msgid "Open the projects directory"
+msgstr "Відкрити довідник проєктів"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.res_config_settings_view_form_inherit_warehouse
+msgid "Open the warehouse directory"
+msgstr "Відкрити довідник Склади"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__paid
+msgid "Paid"
+msgstr "Оплачено"
+
+#. module: warehouse
+#: model:ir.model,name:warehouse.model_warehouse_parsel
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__parsel_id
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_receive__parsel_id
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_ship__parsel_id
+#: model:ir.model.fields,field_description:warehouse.field_wizard_delete_parsel__parsel_id
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_parcel_form
+msgid "Parcel"
+msgstr "Посилка"
+
+#. module: warehouse
+#. odoo-python
+#: code:addons/warehouse/models/parsel.py:0
+msgid "Parcel '%s' is already archived."
+msgstr "Посилка «%s» уже заархівована."
+
+#. module: warehouse
+#. odoo-python
+#: code:addons/warehouse/models/parsel.py:0
+msgid "Parcel '%s' is not archived."
+msgstr "Посилка «%s» не заархівована."
+
+#. module: warehouse
+#: model:ir.model,name:warehouse.model_wizard_delete_parsel
+msgid "Parcel Deletion Confirmation"
+msgstr "Майстер: підтвердження видалення посилки"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_parcel_form
+msgid "Parcel Parameters"
+msgstr "Параметри посилки"
+
+#. module: warehouse
+#: model:ir.actions.act_window,name:warehouse.warehouse_parsel_act_window
+#: model:ir.ui.menu,name:warehouse.parsel_menu
+msgid "Parcels"
+msgstr "Посилки"
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_parsel__state__pending
+msgid "Pending"
+msgstr "Очікується"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__planned_arrival_date
+msgid "Planned Arrival Date"
+msgstr "Планова дата прибуття"
+
+#. module: warehouse
+#: model:ir.model,name:warehouse.model_warehouse_project
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__project_id
+msgid "Project"
+msgstr "Проєкт"
+
+#. module: warehouse
+#: model:ir.actions.act_window,name:warehouse.warehouse_project_act_window
+#: model_terms:ir.ui.view,arch_db:warehouse.res_config_settings_view_form_inherit_warehouse
+msgid "Projects"
+msgstr "Проєкти"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__quantity
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_receive__quantity
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_to_ship__quantity
+msgid "Quantity"
+msgstr "Кількість"
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_parsel__state__ready_to_ship
+msgid "Ready to Ship"
+msgstr "Готова до відправки"
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_to_receive__move_type__minus
+msgid "Received (Minus)"
+msgstr "Отримано (Мінус)"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__received_date
+msgid "Received Date"
+msgstr "Дата отримання"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__recipient_id
+msgid "Recipient"
+msgstr "Отримувач"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__in_stock_ids
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_in_stock_form
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_in_stock_tree
+msgid "Register 'In Stock'"
+msgstr "Регістр «На складі»"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__to_receive_ids
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_to_receive_form
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_to_receive_tree
+msgid "Register 'To Receive'"
+msgstr "Регістр «До отримання»"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__to_ship_ids
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_to_ship_form
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_to_ship_tree
+msgid "Register 'To Ship'"
+msgstr "Регістр «До відправки»"
+
+#. module: warehouse
+#: model:ir.model,name:warehouse.model_warehouse_in_stock
+msgid "Register In Stock"
+msgstr "Регістр «На складі»"
+
+#. module: warehouse
+#: model:ir.model,name:warehouse.model_warehouse_to_receive
+msgid "Register To Receive"
+msgstr "Регістр «До отримання»"
+
+#. module: warehouse
+#: model:ir.model,name:warehouse.model_warehouse_to_ship
+msgid "Register To Ship"
+msgstr "Регістр «До відправки»"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__activity_user_id
+msgid "Responsible User"
+msgstr "Відповідальний"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_parcel_form
+msgid "Restore from Archive"
+msgstr "Відновити з архіву"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr ""
+
+#. module: warehouse
+#: model:ir.ui.menu,name:warehouse.warehouse_menu_settings
+msgid "Settings"
+msgstr "Налаштування"
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_to_ship__move_type__minus
+msgid "Shipped (Minus)"
+msgstr "Відправлено (Мінус)"
+
+#. module: warehouse
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_in_stock__move_type__minus
+msgid "Shipped Out (Minus)"
+msgstr "Вибуття зі складу (Мінус)"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_project__show_in_arm_reception
+msgid "Show in ARM Reception"
+msgstr "Показувати в АРМ Приймання"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_search_view
+msgid "Show only active parcels"
+msgstr "Показати лише активні посилки"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.parsel_search_view
+msgid "Show only archived parcels"
+msgstr "Показати лише заархівовані посилки"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__state
+msgid "Status"
+msgstr "Статус"
+
+#. module: warehouse
+#: model:ir.model.fields,help:warehouse.field_warehouse_parsel__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Статус на основі активностей\n"
+"Прострочено: Термін виконання вже минув\n"
+"Сьогодні: Дата активності — сьогодні\n"
+"Заплановано: Майбутні активності"
+
+#. module: warehouse
+#: model:ir.actions.act_window,name:warehouse.warehouse_storage_act_window
+msgid "Storages"
+msgstr "Склади"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.res_config_settings_view_form_inherit_warehouse
+msgid ""
+"The carriers directory stores general information about shipping carriers."
+msgstr ""
+"Довідник перевізників зберігає загальну інформацію про транспортні компанії."
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.res_config_settings_view_form_inherit_warehouse
+msgid ""
+"The projects directory stores general information about company projects."
+msgstr "Довідник перевізників зберігає загальну інформацію про транспортні компанії."
+
+#. module: warehouse
+#: model:ir.actions.act_window,name:warehouse.action_register_receive
+#: model:ir.actions.act_window,name:warehouse.action_warehouse_to_receive
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__to_receive_count
+#: model:ir.model.fields.selection,name:warehouse.selection__warehouse_parsel__state__to_receive
+msgid "To Receive"
+msgstr "До отримання"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__to_receive_qty_total
+msgid "To Receive (Total Quantity)"
+msgstr "До отримання (загальна кількість)"
+
+#. module: warehouse
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_parcel_form
+msgid "To Receive (Total)"
+msgstr "До отримання (усього)"
+
+#. module: warehouse
+#: model:ir.actions.act_window,name:warehouse.action_register_ship
+#: model:ir.actions.act_window,name:warehouse.action_warehouse_to_ship
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__to_ship_count
+#: model_terms:ir.ui.view,arch_db:warehouse.view_warehouse_parcel_form
+msgid "To Ship"
+msgstr "До відправки"
+
+#. module: warehouse
+#: model:ir.model.fields,help:warehouse.field_warehouse_parsel__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Тип виняткової активності у записі."
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__uuid_wms
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_project__uuid_wms
+msgid "UUID WMS"
+msgstr "UUID WMS"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__write_date_formatted
+msgid "Updated"
+msgstr "Оновлено"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__warehouse_id
+#: model:ir.ui.menu,name:warehouse.warehouse_root_menu
+msgid "Warehouse"
+msgstr "Склад"
+
+#. module: warehouse
+#: model:ir.model,name:warehouse.model_warehouse_storage
+#: model_terms:ir.ui.view,arch_db:warehouse.res_config_settings_view_form_inherit_warehouse
+msgid "Warehouses"
+msgstr "Склади"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__weight
+msgid "Weight"
+msgstr "Вага"
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_parsel__width
+msgid "Width"
+msgstr "Ширина"
+
+#. module: warehouse
+#. odoo-python
+#: code:addons/warehouse/wizard/wizard_delete_parsel.py:0
+msgid "You must confirm the deletion."
+msgstr "Ви повинні підтвердити видалення."
+
+#. module: warehouse
+#: model:ir.model.fields,field_description:warehouse.field_warehouse_in_stock__zone
+msgid "Zone"
+msgstr "Зона"

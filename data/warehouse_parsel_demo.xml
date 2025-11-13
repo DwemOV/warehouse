@@ -1,0 +1,56 @@
+<odoo>
+    <!-- Демонстраційні посилки -->
+    <record id="warehouse_parsel_demo_1" model="warehouse.parsel">
+        <field name="name">MCN123456789CN</field>
+        <field name="barcode_mmpo">MMP0987654321</field>
+        <field name="recipient_id" ref="base.res_partner_1"/>
+        <field name="address">м. Київ, вул. Лесі Українки, 25</field>
+        <field name="carrier_id" ref="carrier_ukrposhta"/>
+        <field name="project_id" ref="warehouse_project_china"/>
+        <field name="planned_arrival_date">2025-11-10</field>
+        <field name="length">35.5</field>
+        <field name="width">22.3</field>
+        <field name="height">12.1</field>
+        <field name="weight">4.250</field>
+        <field name="pieces">2</field>
+        <field name="paid">True</field>
+        <field name="send_allowed">True</field>
+        <field name="state">draft</field>
+    </record>
+
+    <record id="warehouse_parsel_demo_2" model="warehouse.parsel">
+        <field name="name">MCN987654321CN</field>
+        <field name="barcode_mmpo">MMP5551231234</field>
+        <field name="recipient_id" ref="base.res_partner_2"/>
+        <field name="address">м. Львів, вул. Городоцька, 78</field>
+        <field name="carrier_id" ref="carrier_meest"/>
+        <field name="project_id" ref="warehouse_project_china"/>
+        <field name="planned_arrival_date">2025-11-12</field>
+        <field name="length">40.0</field>
+        <field name="width">28.0</field>
+        <field name="height">14.5</field>
+        <field name="weight">6.700</field>
+        <field name="pieces">1</field>
+        <field name="paid">False</field>
+        <field name="send_allowed">True</field>
+        <field name="state">draft</field>
+    </record>
+
+    <record id="warehouse_parsel_demo_3" model="warehouse.parsel">
+        <field name="name">MCN111222333CN</field>
+        <field name="barcode_mmpo">MMP9991113333</field>
+        <field name="recipient_id" ref="base.res_partner_3"/>
+        <field name="address">м. Одеса, просп. Шевченка, 12</field>
+        <field name="carrier_id" ref="warehouse_project_post"/>
+        <field name="project_id" ref="carrier_meest"/>
+        <field name="planned_arrival_date">2025-11-15</field>
+        <field name="length">50.0</field>
+        <field name="width">30.0</field>
+        <field name="height">20.0</field>
+        <field name="weight">9.250</field>
+        <field name="pieces">3</field>
+        <field name="paid">True</field>
+        <field name="send_allowed">False</field>
+        <field name="state">draft</field>
+    </record>
+</odoo>

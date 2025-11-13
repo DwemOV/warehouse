@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="warehouse_project_china" model="warehouse.project">
+        <field name="name">Китайська компанія</field>
+        <field name="days_to_expire">30</field>
+        <field name="show_in_arm_reception">True</field>
+    </record>
+
+    <record id="warehouse_project_post" model="warehouse.project">
+        <field name="name">Пошта</field>
+        <field name="days_to_expire">15</field>
+        <field name="show_in_arm_reception">False</field>
+    </record>
+
+    <record id="warehouse_project_commerce" model="warehouse.project">
+        <field name="name">Комерція</field>
+        <field name="days_to_expire">45</field>
+        <field name="show_in_arm_reception">True</field>
+    </record>
+</odoo>

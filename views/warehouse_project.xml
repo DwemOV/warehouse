@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<!--    форма єлементу-->
+    <record id="warehouse_project_form_view" model="ir.ui.view">
+    <field name="name">warehouse.project.form</field>
+    <field name="model">warehouse.project</field>
+    <field name="arch" type="xml">
+        <form>
+            <sheet>
+
+                <group>
+                    <field name="id" readonly="1"/>
+                    <field name="create_date" readonly="1"/>
+                    <field name="uuid_wms" readonly="1"/>
+                </group>
+
+                <separator  colspan="2"/>
+
+                <group col="2">
+                    <field name="name"/>
+                    <field name="days_to_expire"/>
+                    <field name="show_in_arm_reception"/>
+                </group>
+
+            </sheet>
+        </form>
+    </field>
+</record>
+
+<!--форма списку-->
+        <record id="warehouse_project_list_view" model="ir.ui.view">
+            <field name="name">warehouse.project.list</field>
+            <field name="model">warehouse.project</field>
+            <field name="arch" type="xml">
+                <list>
+                    <field name="id"/>
+                    <field name="create_date"/>
+                    <field name="name"/>
+
+                </list>
+            </field>
+        </record>
+
+    <!--форма пошуку-->
+        <record id="project_search_view" model="ir.ui.view">
+            <field name="name">warehouse.project.search</field>
+            <field name="model">warehouse.project</field>
+            <field name="arch" type="xml">
+                <search>
+                    <field name="name"/>
+                    <field name="create_date"/>
+
+                    <filter name="today" string="Created Today"
+                            domain="[('create_date', '>=', (context_today()))]"/>
+                    <group expand="1" string="Group By">
+                        <filter name="group_by_name" string="By Name"
+                                context="{'group_by': 'name'}"/>
+                        <filter name="group_by_date" string="By Date"
+                                context="{'group_by': 'create_date'}"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+<!--список канбан-->
+        <record id="project_kanban_view" model="ir.ui.view">
+            <field name="name">warehouse.project.kanban</field>
+            <field name="model">warehouse.project</field>
+            <field name="arch" type="xml">
+                <kanban>
+                    <field name="id"/>
+                    <field name="name"/>
+                    <templates>
+                        <t t-name="kanban-box">
+                            <div class="oe_kanban_global_click o_res_partner_kanban">
+                                <div class="oe_kanban_details">
+                                    <strong class="o_kanban_record_title oe_partner_heading">
+                                        <field name="id"/>
+                                        <field name="name"/>
+                                        <field name="create_date"/>
+                                    </strong>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+</odoo>

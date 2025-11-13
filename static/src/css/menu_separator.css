@@ -1,0 +1,8 @@
+/* Робимо роздільник між пунктами меню */
+.o_menu_item[data-menu-xmlid="warehouse.menu_separator_warehouse"] {
+    pointer-events: none !important;  /* щоб не клікався */
+    height: 1px;
+    margin: 4px 8px;
+    background-color: var(--border-color);
+    opacity: 0.5;
+}

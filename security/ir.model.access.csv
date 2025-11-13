@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access__parsel__user,access__parsel_user,model_warehouse_parsel,base.group_user,1,1,1,1
+access__warehouse_storage__user,access__warehouse_storage_user,model_warehouse_storage,base.group_user,1,1,1,1
+access__storage__user,access__carrier_user,model_warehouse_carrier,base.group_user,1,1,1,1
+access__project__user,access__project_user,model_warehouse_project,base.group_user,1,1,1,1
+access__wizard_delete_parsel__user,access__wizard_delete_parsel_user,model_wizard_delete_parsel,base.group_user,1,1,1,1
+access__warehouse_to_receive__user,access__warehouse_to_receive_user,model_warehouse_to_receive,base.group_user,1,1,1,1
+access__warehouse_to_ship__user,access__warehouse_to_ship_user,model_warehouse_to_ship,base.group_user,1,1,1,1
+access__warehouse_in_stock_user,access__warehouse_in_stock_user,model_warehouse_in_stock,base.group_user,1,1,1,1
+access__warehouse_manager_user,access__warehouse_manager_user,model_warehouse_manager,base.group_user,1,1,1,1

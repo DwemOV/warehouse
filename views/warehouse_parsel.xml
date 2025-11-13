@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<!--    форма єлементу-->
+  <record id="view_warehouse_parcel_form" model="ir.ui.view">
+    <field name="name">warehouse.parcel.form</field>
+    <field name="model">warehouse.parsel</field>
+    <field name="arch" type="xml">
+        <form string="Parcel" class="o_form_sheet_bg" create="true" edit="true">
+
+            <sheet>
+
+                 <div class="oe_button_box" name="button_box">
+                    <button name="action_open_to_receive" type="object"
+                            class="oe_stat_button" icon="fa-arrow-down">
+                        <field name="to_receive_total" widget="statinfo" string="To Receive (Total)"/>
+                    </button>
+
+                    <button name="action_open_in_stock" type="object"
+                            class="oe_stat_button" icon="fa-sticky-note-o">
+                        <field name="in_stock_total" widget="statinfo" string="In Stock"/>
+                    </button>
+
+                    <button name="action_open_to_ship" type="object"
+                            class="oe_stat_button" icon="fa-arrow-up">
+                        <field name="to_ship_total" widget="statinfo" string="To Ship"/>
+                    </button>
+                </div>
+                <header>
+                    <button name="action_archive" type="object" string="Add to Archive"
+                        class="btn-secondary" icon="fa-archive"
+                        invisible="not active"/>
+                    <button name="action_unarchive" type="object" string="Restore from Archive"
+                        class="btn-success" icon="fa-undo"
+                        invisible="active"/>
+                    <button name="action_open_delete_wizard"
+                        type="object"
+                        string="Delete"
+                        class="btn-danger"
+                        icon="fa-trash"/>
+<!--state-->
+
+                    <field name="state"
+                           widget="statusbar"
+                           options="{'clickable': '1'}"
+                           statusbar_visible="draft,not_found,pending,to_receive,in_stock,ready_to_ship,cancelled,delivered,disposed"/>
+
+
+
+                    <widget name="web_ribbon"
+                            title="Archived"
+                            bg_color="bg-danger"
+                            invisible="active"/>
+                    <field name="active" invisible="1"/>
+
+                </header>
+                <notebook>
+                    <page string="Main">
+                        <group>
+                            <group>
+                                <field name="name"/>
+                                <field name="barcode_mmpo"/>
+                                <field name="uuid_wms" readonly="1"/>
+                                <field name="recipient_id"/>
+                                <field name="address" readonly="1"/>
+                                <field name="carrier_id"/>
+                                <field name="project_id"/>
+                            </group>
+                            <group>
+                                <field name="create_date_formatted" readonly="1"/>
+                                <field name="write_date_formatted" readonly="1"/>
+                                <field name="planned_arrival_date"/>
+                                <field name="received_date"/>
+                                <field name="comment"/>
+                            </group>
+                        </group>
+
+                        <group string="Parcel Parameters">
+                            <group>
+                                <field name="length"/>
+                                <field name="width"/>
+                                <field name="height"/>
+                                <field name="weight"/>
+                                <field name="pieces"/>
+                            </group>
+                            <group>
+                                <field name="paid"/>
+                                <field name="send_allowed"/>
+
+                            </group>
+                        </group>
+                    </page>
+
+                    <page string="Change History">
+                        <field name="change_log" nolabel="1" widget="html" readonly="1"/>
+                    </page>
+
+                </notebook>
+            </sheet>
+        </form>
+    </field>
+</record>
+
+<!--    панель пошуку-->
+    <record id="product_template_search_panel" model="ir.ui.view">
+       <field name="name">warehouse..search.panel</field>
+       <field name="model">warehouse.parsel</field>
+       <field name="inherit_id" ref="warehouse.parsel_search_view"/>
+       <field name="arch" type="xml">
+           <search position="inside">
+               <searchpanel>
+                   <field name="recipient_id" icon="fa-filter" string="recipient" select="multi"/>
+                   <field name="project_id" icon="fa-filter" string="project" select="multi"/>
+                   <field name="carrier_id" icon="fa-filter" string="carrier" select="multi"/>
+               </searchpanel>
+           </search>
+       </field>
+    </record>
+<!--форма списку-->
+        <record id="warehouse_parsel_list_view" model="ir.ui.view">
+            <field name="name">warehouse.parsel.list</field>
+            <field name="model">warehouse.parsel</field>
+            <field name="arch" type="xml">
+                <list string="Parcels" >
+                    <field name="name" sum="total"/>
+                    <field name="barcode_mmpo"/>
+                    <field name="create_date" string="Created"/>
+                    <field name="write_date_formatted"/>
+                    <field name="planned_arrival_date"/>
+                    <field name="received_date"/>
+                    <field name="state"/>
+                    <field name="pieces" optional="hide" sum="total"/>
+                </list>
+            </field>
+        </record>
+<!--форма пошуку-->
+        <record id="parsel_search_view" model="ir.ui.view">
+            <field name="name">warehouse.parsel.search</field>
+            <field name="model">warehouse.parsel</field>
+            <field name="arch" type="xml">
+                <search>
+                    <field name="name"/>
+                    <field name="barcode_mmpo"/>
+                    <field name="create_date"/>
+                    <field name="write_date_formatted"/>
+                    <field name="planned_arrival_date"/>
+                    <field name="received_date"/>
+                    <field name="state"/>
+
+                    <filter name="today" string="Created Today"
+                            domain="[('create_date', '>=', (context_today()))]"/>
+                    <group expand="1" string="Group By">
+                        <filter name="group_by_name" string="By Name"
+                                context="{'group_by': 'name'}"/>
+                        <filter name="group_by_date" string="By Date"
+                                context="{'group_by': 'create_date'}"/>
+                        <filter name="group_by_status" string="By Status"
+                                context="{'group_by': 'state'}"/>
+                        <filter name="group_by_project" string="By Project"
+                                context="{'group_by': 'project_id'}"/>
+                    </group>
+                    <separator string="Filters"/>
+
+                    <group string="Activity Status">
+                        <filter name="active_only"
+                                string="Active"
+                                domain="[('active', '=', True)]"
+                                help="Show only active parcels"/>
+                        <filter name="archived_only"
+                                string="Archived"
+                                domain="[('active', '=', False)]"
+                                help="Show only archived parcels"/>
+                    </group>
+                </search>
+            </field>
+        </record>
+
+<!--список канбан-->
+    <record id="parsel_kanban_view" model="ir.ui.view">
+    <field name="name">warehouse.parsel.kanban</field>
+    <field name="model">warehouse.parsel</field>
+    <field name="arch" type="xml">
+        <kanban class="o_kanban_small_column">
+            <field name="name"/>
+            <field name="barcode_mmpo"/>
+            <field name="create_date"/>
+            <field name="write_date_formatted"/>
+            <field name="planned_arrival_date"/>
+            <field name="received_date"/>
+            <field name="state"/>
+            <field name="active" readonly="0"/>
+
+            <templates>
+                <t t-name="kanban-box">
+                    <div class="oe_kanban_global_click o_kanban_record">
+                        <div class="o_kanban_card o_kanban_card_content">
+                            <div class="o_kanban_details">
+                                <div><strong>Barcode: </strong><field name="name"/></div>
+                                <div><strong>Created: </strong><field name="create_date"/></div>
+                                <div><strong>Author: </strong><field name="create_uid"/></div>
+                                <div><strong>Status: </strong><field name="state"/></div>
+                                <div style="margin-top:6px;">
+                                    <strong>Activity: </strong>
+                                    <span t-if="record.active.raw_value">
+                                        <span style="color:green; font-weight:bold;">Active</span>
+                                    </span>
+                                    <span t-else="record.active.raw_value = False">
+                                        <span style="color:red; font-weight:bold;">Archived</span>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </t>
+            </templates>
+        </kanban>
+    </field>
+</record>
+
+
+<record id="view_warehouse_parcel_form_inherit_chatter" model="ir.ui.view">
+    <field name="name">warehouse.parsel.form.inherit.chatter</field>
+    <field name="model">warehouse.parsel</field>
+    <field name="inherit_id" ref="warehouse.view_warehouse_parcel_form"/>
+    <field name="arch" type="xml">
+        <xpath expr="//sheet" position="after">
+            <chatter/>
+        </xpath>
+    </field>
+</record>
+</odoo>

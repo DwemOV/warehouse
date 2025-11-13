@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Демо-склади -->
+    <record id="warehouse_storage_main" model="warehouse.storage">
+        <field name="name">Головний склад</field>
+    </record>
+
+    <record id="warehouse_storage_east" model="warehouse.storage">
+        <field name="name">Східний склад</field>
+    </record>
+
+    <record id="warehouse_storage_west" model="warehouse.storage">
+        <field name="name">Західний склад</field>
+    </record>
+
+    <record id="warehouse_storage_south" model="warehouse.storage">
+        <field name="name">Південний склад</field>
+    </record>
+
+    <record id="warehouse_storage_north" model="warehouse.storage">
+        <field name="name">Північний склад</field>
+    </record>
+</odoo>
