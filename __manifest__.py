@@ -11,7 +11,7 @@
     "license": "OPL-1",
     "application": True,
     "installable": True,
-    "depends": ["base", "base_setup", "mail", "contacts", "queue_job"],
+    "depends": ["base", "base_setup", "mail", "contacts", "warehouse_rabbit"],
     "data": [
         'security/ir.model.access.csv',
         'views/warehouse_parsel.xml',

@@ -50,7 +50,12 @@ class WarehouseToReceive(models.Model):
     ], string="Movement Type", required=True, default='plus')
 
     date = fields.Datetime(string="Date", default=fields.Datetime.now)
-    parsel_id = fields.Many2one("warehouse.parsel", string="Parcel", required=True,  ondelete="cascade")
+    parsel_id = fields.Many2one(
+        "warehouse.parsel",
+        string="Parcel",
+        required=True,
+        ondelete="cascade")
+
     quantity = fields.Float(string="Quantity")
 
     def _get_default_quantity(self, vals):
@@ -91,7 +96,11 @@ class WarehouseInStock(models.Model):
     ], string="Movement Type", required=True, default='plus')
 
     date = fields.Datetime(string="Date", default=fields.Datetime.now)
-    parsel_id = fields.Many2one("warehouse.parsel", string="Parcel", required=True,  ondelete="cascade")
+    parsel_id = fields.Many2one(
+        "warehouse.parsel",
+        string="Parcel",
+        required=True,
+        ondelete="cascade")
     warehouse_id = fields.Many2one("warehouse.carrier", string="Warehouse")
     zone = fields.Char(string="Zone")
     cell = fields.Char(string="Cell")

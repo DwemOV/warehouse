@@ -5,4 +5,3 @@ from . import res_config_settings
 from . import project
 from . import warehouse_registers
 from . import manager
-from . import rabbit_jobs

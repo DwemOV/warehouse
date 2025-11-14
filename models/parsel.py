@@ -1,5 +1,6 @@
 import logging
 import uuid
+import json
 
 from odoo import models, fields, api, _
 from odoo.exceptions import ValidationError
@@ -120,6 +121,7 @@ class Parsel(models.Model):
         return super(Parsel, self).create(vals)
 
     def write(self, vals):
+
         if self.env.context.get('install_mode') or self.env.context.get('test_mode'):
             return super().write(vals)
 
@@ -141,6 +143,9 @@ class Parsel(models.Model):
             for rec in self:
                 html = rec._generate_change_log_html()
                 rec.with_context(skip_change_log=True).sudo().write({'change_log': html})
+
+        self.env["rabbit.producer"].send_message("parsel", rec.to_json())
+
         return res
 
     def _generate_change_log_html(self):
@@ -327,3 +332,33 @@ class Parsel(models.Model):
                 [('parsel_id', '=', rec.id)], ['quantity']
             ))
 
+    def to_json(self):
+        """Return JSON string with all fields of the record."""
+        self.ensure_one()
+
+        data = {}
+
+        for field_name, field in self._fields.items():
+            value = self[field_name]
+
+            # Many2one → {id, name}
+            if field.type == 'many2one':
+                data[field_name] = {
+                    "id": value.id,
+                    "name": value.name if value else False,
+                }
+
+            # One2many / Many2many → [ids]
+            elif field.type in ('one2many', 'many2many'):
+                data[field_name] = value.ids
+
+            # Binary → skip or encode
+            elif field.type == 'binary':
+                data[field_name] = False  # можна замінити на base64
+
+            # Інші типи
+            else:
+                data[field_name] = value
+
+        # Повертаємо JSON-строку
+        return json.dumps(data, ensure_ascii=False, default=str)
